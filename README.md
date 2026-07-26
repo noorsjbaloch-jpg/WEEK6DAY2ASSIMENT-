@@ -1,2 +1,3 @@
 # WEEK6DAY2ASSIMENT-
-All tasks have been completed and Code is running smoothly.
+
+All tasks have been completed and code is running smoothly.
